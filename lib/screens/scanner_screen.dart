@@ -22,8 +22,8 @@ class _ScannerScreenState extends State<ScannerScreen>
     torchEnabled: false,
   );
 
-  List<int> _scannedIds = [];
-  Set<int> _duplicateGuard = {};
+  final List<int> _scannedIds = [];
+  final Set<int> _duplicateGuard = {};
   String? _lastScannedLabel;
   bool _torchOn = false;
   bool _isQrMode = true; // true = QR, false = Barcode
